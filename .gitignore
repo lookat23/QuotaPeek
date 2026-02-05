@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+.env
+
+*.log
+*.tmp
+*.swp
+
+api_call_results.json

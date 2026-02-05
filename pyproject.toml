@@ -1,0 +1,12 @@
+[project]
+name = "quota-peek"
+version = "0.1.0"
+description = "Quota fetch script for CLIProxyAPI management."
+requires-python = ">=3.9"
+dependencies = [
+  "requests",
+  "python-dotenv",
+]
+
+[tool.uv]
+dev-dependencies = []
