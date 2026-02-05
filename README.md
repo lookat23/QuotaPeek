@@ -21,7 +21,7 @@ CLIProxyAPI 配额查看器
 python web_server.py
 ```
 
-启动后访问：`http://127.0.0.1:8000/?key=你的WEB_KEY`
+启动后访问：`http://实际绑定地址:8000/?key=你的WEB_KEY`（局域网访问可用本机 IP）
 
 ## 接口说明
 

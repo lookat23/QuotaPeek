@@ -99,7 +99,8 @@ def main() -> None:
     except ValueError as exc:
         raise RuntimeError("PORT 必须是数字") from exc
     server = ThreadingHTTPServer(("0.0.0.0", port), QuotaHandler)
-    print(f"Serving on http://127.0.0.1:{port}")
+    host, bound_port = server.server_address
+    print(f"Serving on http://{host}:{bound_port}")
     server.serve_forever()
 
 
